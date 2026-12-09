@@ -1,0 +1,31 @@
+Format: 1.8
+Date: Fri, 08 Mar 2024 00:00:00 -0000
+Source: ros-humble-teleop-twist-keyboard
+Binary: ros-humble-teleop-twist-keyboard
+Built-For-Profiles: noudeb
+Architecture: arm64
+Version: 2-2026.12.09.10.43
+Distribution: jammy
+Urgency: high
+Maintainer: Chris Lalancette <clalancette@openrobotics.org>
+Changed-By: Chris Lalancette <clalancette@openrobotics.org>
+Description:
+ ros-humble-teleop-twist-keyboard - A robot-agnostic teleoperation node to convert keyboard commands
+Changes:
+ ros-humble-teleop-twist-keyboard (2-2026.12.09.10.43) jammy; urgency=high
+ .
+   * Fixes for flake8. (#29 <https://github.com/ros2/teleop_twist_keyboard/issues/29>)
+   * Show command to change topic name on readme (#27 <https://github.com/ros2/teleop_twist_keyboard/issues/27>)
+   * Remove url for ros1 on package.xml (#28 <https://github.com/ros2/teleop_twist_keyboard/issues/28>)
+   * Added TwistStamped option (#26 <https://github.com/ros2/teleop_twist_keyboard/issues/26>)
+   * Switch to underscores for setup.cfg. (#25 <https://github.com/ros2/teleop_twist_keyboard/issues/25>)
+   * Contributors: Asuki Kono, Chris Lalancette, agyoungs
+Checksums-Sha1:
+ 9aa61fa01ca1542b2dc121427919954cc1aacb88 7441 ros-humble-teleop-twist-keyboard_2-2026.12.09.10.43_arm64.buildinfo
+ baf5e93faba69c4af40300045f29bd0ee8eb482c 9768 ros-humble-teleop-twist-keyboard_2-2026.12.09.10.43_arm64.deb
+Checksums-Sha256:
+ d8c200442039be75bebd1e5ad83a78020158eed3cf23daf00f7667bf64cf73e7 7441 ros-humble-teleop-twist-keyboard_2-2026.12.09.10.43_arm64.buildinfo
+ 6f2d3623d4d165f6b8b7c9516046c53d2e70a23945ed3035ead571e3edbd075a 9768 ros-humble-teleop-twist-keyboard_2-2026.12.09.10.43_arm64.deb
+Files:
+ eec05ed04bce9d33583cafc6bba74297 7441 misc optional ros-humble-teleop-twist-keyboard_2-2026.12.09.10.43_arm64.buildinfo
+ 6803a732f54013957eff7cbc46532fc6 9768 misc optional ros-humble-teleop-twist-keyboard_2-2026.12.09.10.43_arm64.deb

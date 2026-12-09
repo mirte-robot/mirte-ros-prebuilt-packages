@@ -1,0 +1,30 @@
+Format: 1.8
+Date: Thu, 07 May 2026 00:00:00 -0000
+Source: ros-humble-web-video-server
+Binary: ros-humble-web-video-server
+Built-For-Profiles: noudeb
+Architecture: arm64
+Version: 3.1.1-4-g5c60fad-2026.12.09.10.44
+Distribution: jammy
+Urgency: high
+Maintainer: Błażej Sowa <blazej@fictionlab.pl>
+Changed-By: Błażej Sowa <blazej@fictionlab.pl>
+Description:
+ ros-humble-web-video-server - HTTP Streaming of ROS Image Topics in Multiple Formats
+Changes:
+ ros-humble-web-video-server (3.1.1-4-g5c60fad-2026.12.09.10.44) jammy; urgency=high
+ .
+   * fix: Don't link against Boost::system (#200)
+   * Contributors: Błażej Sowa
+Checksums-Sha1:
+ 425913085f4831858350aac6f4f6236be081c9d5 7160296 ros-humble-web-video-server-dbgsym_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.ddeb
+ e9200f1ce0e5ff6dbbdc639c1f568cdc88d95528 35649 ros-humble-web-video-server_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.buildinfo
+ 7fca1032745bd234de6c4d05f0120c35bdd58d3c 296432 ros-humble-web-video-server_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.deb
+Checksums-Sha256:
+ fe13767037c45d16e97fa1048aa09e3465e91810b8971a9e2521c618d7ca084f 7160296 ros-humble-web-video-server-dbgsym_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.ddeb
+ 81828d8853829cd65f8d9e455fbcc55d216c589455c6aae3e9651a07f480c24b 35649 ros-humble-web-video-server_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.buildinfo
+ b15a28265358092b94287ffe841fe62da24199eb97a2c8de8c65e46f09fcd298 296432 ros-humble-web-video-server_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.deb
+Files:
+ 672fd29432524e732ed1cd0dd5d504a6 7160296 debug optional ros-humble-web-video-server-dbgsym_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.ddeb
+ 2b696f7f91501462b8a82028d24cede7 35649 misc optional ros-humble-web-video-server_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.buildinfo
+ 3858505e7998b2a78242b3177c07e7a2 296432 misc optional ros-humble-web-video-server_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.deb

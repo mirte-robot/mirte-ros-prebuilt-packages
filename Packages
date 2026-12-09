@@ -1,0 +1,555 @@
+Package: ros-humble-astra-camera-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 2-2026.12.09.10.28
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-astra-camera
+Maintainer: Joe Dong <jian.dong@pobox.com>
+Installed-Size: 12725
+Depends: ros-humble-astra-camera (= 2-2026.12.09.10.28)
+Filename: ./ros-humble-astra-camera-dbgsym_2-2026.12.09.10.28_arm64.ddeb
+Size: 11095280
+MD5sum: c0af04df82c8e190dbaa1799ab04408c
+SHA1: 5c9df6930eca672d7cf95611b7a80a74f2ade029
+SHA256: 4fca94644ff7b5d5c855d46c5100be1da4c5506c5d81ac33e6d14cdbc7ddca57
+SHA512: ed696514064beac05661e2d5d4f65dbed564938400c67984ada2dc0479db21e0e4d96dd3a097e7db2d66f0ad8160cfb5070c537ce5d240b22990562538cbf0fb
+Description: debug symbols for ros-humble-astra-camera
+Build-Ids: 61fa2f7880990ac00a147506d63e9846c572999d 77ae1c16db13b216a3491b05c9e3056d7e2b2369 8a675517710c5a76d161a0ad32bf265da70aa35f a4443d41ba19b5ef386095f7c23750f70f8bf934 ae0cc95081ba9f0c2a4dc6d3302a032677e4e07d dc5ae2e10b4416d1f24a6a65d3b07b96fbf136d7 fc5abc195f9eae30e70a8f74335a33b03e587e2a
+
+Package: ros-humble-astra-camera-msgs-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 2-2026.12.09.10.26
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-astra-camera-msgs
+Maintainer: Joe Dong <mocun@orbbec.com>
+Installed-Size: 1275
+Depends: ros-humble-astra-camera-msgs (= 2-2026.12.09.10.26)
+Filename: ./ros-humble-astra-camera-msgs-dbgsym_2-2026.12.09.10.26_arm64.ddeb
+Size: 819386
+MD5sum: 679a26160ea5043735c72149291d3d68
+SHA1: 73d1cb7e346ca460edfe0dc04a4a0ad6d1c19a64
+SHA256: 8fadf297e067b377b0e32d866d9046ba9da0fd0eff75bd87d954a6311fbe2849
+SHA512: e80bed5a57dae9147ff0e01ae31b287f9fc94f922c0b99877bc3462cf09d5e4a15fe9601503a718db5cd81dc604a84916e8b594f43cbfc352b95afd5307f37dd
+Description: debug symbols for ros-humble-astra-camera-msgs
+Build-Ids: 05f4e0650d7716da91ad591c3f644abd776f66de 0f23412a149f56497572f90cac3328141b2adaf4 190fb4fc0e0a6f53bbbda43c4aba2953ce84363a 37262450626ef4b0eefaf443f221e1125500695f 3f39f076e860c9cd58b130f7709840de0cc2743b 426fa9154584c2e37cb221874f29574d64a6e75c 592b8ec09f60b918de3400c41461b59add707339 5bc31eacb080891a6d223a58b0c5eab5e4c55ca3 aca49dc846a4b956260f9535aa8550edf67a8293 c9a549dc93d7be3b408249a1b0378a8a219d920c caab4ccd0c30b0ea2c3ad4ae6e36094f9cb7063b d2e2c300cccafb1c407107af0c39e4bfbef51d7f
+
+Package: ros-humble-astra-camera-msgs
+Architecture: arm64
+Version: 2-2026.12.09.10.26
+Priority: optional
+Section: misc
+Maintainer: Joe Dong <mocun@orbbec.com>
+Installed-Size: 2005
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 5.2), ros-humble-fastcdr, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs
+Filename: ./ros-humble-astra-camera-msgs_2-2026.12.09.10.26_arm64.deb
+Size: 126582
+MD5sum: aa355b7d93737edb95ccab19cbc89c0c
+SHA1: 452ea5f0406ac9cc53380b3f5dc170fe200a71c8
+SHA256: 7ca6a503c9821c27f8cccd930fb60c10a131f18f2ace7a217b50428b552ee147
+SHA512: 9d9d2747e8f9854199e33b2bd462e4c892ff69349772c3255fbffeb99858c4e4ce846309a554d82e1f1faac1f3466f2a7834bdd254bb109325a821e725a3050a
+Description: A package containing orbbec camera messages definitions.
+
+Package: ros-humble-astra-camera
+Architecture: arm64
+Version: 2-2026.12.09.10.28
+Priority: optional
+Section: misc
+Maintainer: Joe Dong <jian.dong@pobox.com>
+Installed-Size: 4693
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgoogle-glog0v5 (>= 0.5.0+really0.4.0), libopencv-core4.5d (>= 4.5.4+dfsg), libopencv-imgproc4.5d (>= 4.5.4+dfsg), libopencv-stitching4.5d (>= 4.5.4+dfsg), libstdc++6 (>= 11), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.8), ros-humble-libuvc, libgoogle-glog-dev, nlohmann-json3-dev, ros-humble-ament-index-cpp, ros-humble-ament-lint-auto, ros-humble-ament-lint-common, ros-humble-astra-camera-msgs, ros-humble-builtin-interfaces, ros-humble-camera-info-manager, ros-humble-class-loader, ros-humble-cv-bridge, ros-humble-draco-point-cloud-transport, ros-humble-image-geometry, ros-humble-image-publisher, ros-humble-image-transport, ros-humble-message-filters, ros-humble-point-cloud-transport, ros-humble-rclcpp, ros-humble-rclcpp-components, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-tf2, ros-humble-tf2-eigen, ros-humble-tf2-msgs, ros-humble-tf2-ros, ros-humble-tf2-sensor-msgs, ros-humble-zlib-point-cloud-transport, ros-humble-zstd-point-cloud-transport
+Filename: ./ros-humble-astra-camera_2-2026.12.09.10.28_arm64.deb
+Size: 1029818
+MD5sum: 258cdf97a85c63f2d3c4d917975f8c99
+SHA1: f446c97aecae4b1d99908c8fd9df0833b71140d0
+SHA256: 5a5ac80339d4a310aa295c26733a7a76dd2038d210b821d01c496242086bde52
+SHA512: cb7282db4cfe14abf09af9777e59d46ff1f59b462807ba1f8627d98e1a0ccfafbc79bc71856e81269ecabc98b4a9d6db36da14da1acb03ff2615ccf1f2a2d914
+Description: TODO: Package description
+
+Package: ros-humble-libuvc-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 2-2026.12.09.10.27
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-libuvc
+Maintainer: test <asdf@test.nl>
+Installed-Size: 132
+Depends: ros-humble-libuvc (= 2-2026.12.09.10.27)
+Filename: ./ros-humble-libuvc-dbgsym_2-2026.12.09.10.27_arm64.ddeb
+Size: 97850
+MD5sum: d7fd8ff90b994b063653d3b1c972870c
+SHA1: 8759cf7d3bfd3215b43f4535caad358caed233fe
+SHA256: 30ee1f4da3941674cc69c177e67525d7559924433d271301c1fff164bb55162e
+SHA512: c0bc4a54b6f4582b36de43e850a6c24ca657b70977b6a66867270af4b61bd323b7b0a050b33bc6182eb1173f642ebac8da54af932f881b6f2e14c074ee43441e
+Description: debug symbols for ros-humble-libuvc
+Build-Ids: 2100ab79582acac852ac35ae170a19544763f57c
+
+Package: ros-humble-libuvc
+Architecture: arm64
+Version: 2-2026.12.09.10.27
+Priority: optional
+Section: misc
+Maintainer: test <asdf@test.nl>
+Installed-Size: 583
+Depends: libc6 (>= 2.34), libjpeg8 (>= 8c), libusb-1.0-0 (>= 2:1.0.23~), libjpeg-dev, libusb-1.0-0-dev
+Filename: ./ros-humble-libuvc_2-2026.12.09.10.27_arm64.deb
+Size: 59540
+MD5sum: 999e51026e6a06e9b476826a98e57ef4
+SHA1: ef97db00f556112ab001a8a165bf6a965155049a
+SHA256: f6072bedf820b5a2950e7373f7aefdd9f7b57438847e331fdaa47d911ca559c6
+SHA512: fab924bdf4a3455a436e16482b5a2ad76782787a5b2a33840f09db89c42d094a94d53b5e25cde353d40acf860f71b5dcdfe79f7454d7fa17570f9005fe100013
+Description: libuvc
+
+Package: ros-humble-mirte-arm-control-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.32
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-mirte-arm-control
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 3298
+Depends: ros-humble-mirte-arm-control (= 0.2.2-174-g22e8fbc-2026.12.09.10.32)
+Filename: ./ros-humble-mirte-arm-control-dbgsym_0.2.2-174-g22e8fbc-2026.12.09.10.32_arm64.ddeb
+Size: 2832522
+MD5sum: 0d273349bf655d13763dde401a3fc5f4
+SHA1: 8db50bd7d319a363d96fb69368fcd3fa3e5e3371
+SHA256: 537d7f282dd2c81d559c2846a79468721fb2a8dd3b4c785cca16e0450e286487
+SHA512: b5768226d78a00d2219d1f0bc758fbb88ee761b6be04ef4cefba656432432b601549d94b0c4a62793de321efb31f2852821cae7797a197eb5429b53f3ebeaa75
+Description: debug symbols for ros-humble-mirte-arm-control
+Build-Ids: df041517e12746258b2e340a7de6fc0118b6e00b
+
+Package: ros-humble-mirte-arm-control
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.32
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 660
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), ros-humble-backward-ros, ros-humble-control-toolbox, ros-humble-controller-manager, ros-humble-diff-drive-controller, ros-humble-effort-controllers, ros-humble-forward-command-controller, ros-humble-generate-parameter-library, ros-humble-hardware-interface, ros-humble-joint-state-broadcaster, ros-humble-joint-trajectory-controller, ros-humble-mirte-master-description, ros-humble-mirte-msgs, ros-humble-pluginlib, ros-humble-rclcpp, ros-humble-rclcpp-lifecycle, ros-humble-robot-state-publisher, ros-humble-ros2-controllers, ros-humble-ros2controlcli, ros-humble-ros2launch, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-trajectory-msgs, ros-humble-twist-stamper, ros-humble-xacro
+Filename: ./ros-humble-mirte-arm-control_0.2.2-174-g22e8fbc-2026.12.09.10.32_arm64.deb
+Size: 158048
+MD5sum: 29c3d2bb1284791d6ab89c9ec0d0511f
+SHA1: b0648d0f70d266610c9cfeb76cb9bb1001e7c0e8
+SHA256: 4f70cc099f825a137807a82b447c43f646b738257c39dbcbe67dbf0a23f061db
+SHA512: 5e64fc8364ff65a11545aa4eb01dfd208392de6d17159dc741cbe92e563e60ce63dcfbe6e422a224703f574a404ae1f097c11ac1ac9b42120570cfd7bdf1ad04
+Description: ros2_control hardware interface and controller configuration for the MIRTE Master arm and gripper
+
+Package: ros-humble-mirte-base-control-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.33
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-mirte-base-control
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 4087
+Depends: ros-humble-mirte-base-control (= 0.2.2-174-g22e8fbc-2026.12.09.10.33)
+Filename: ./ros-humble-mirte-base-control-dbgsym_0.2.2-174-g22e8fbc-2026.12.09.10.33_arm64.ddeb
+Size: 3534216
+MD5sum: 5c999ae38ea67c06ab19fdefccaaf1da
+SHA1: 2cd58792f6958e451d4367ceff358da3db2a12b6
+SHA256: 65ef2faee1d8dcab73ccd69f712a910482819c836fb5ef77c3e8c9c5699eac9c
+SHA512: 454f7c7b7b004d08276760d927d875edd1cb47f64eccb9d39cda4d16a200ec338a4674ad5702009dc2757ab5f8a34b45d8071dcde20e08bbc9e402b289dac765
+Description: debug symbols for ros-humble-mirte-base-control
+Build-Ids: 8c98e0a1e27d7b87823040def9a203a5fe7edbc3
+
+Package: ros-humble-mirte-base-control
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.33
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 808
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), ros-humble-backward-ros, ros-humble-clearpath-mecanum-drive-controller, ros-humble-control-toolbox, ros-humble-controller-manager, ros-humble-diff-drive-controller, ros-humble-effort-controllers, ros-humble-filters, ros-humble-forward-command-controller, ros-humble-hardware-interface, ros-humble-joint-state-broadcaster, ros-humble-joint-trajectory-controller, ros-humble-mirte-msgs, ros-humble-pluginlib, ros-humble-rclcpp, ros-humble-rclcpp-lifecycle, ros-humble-robot-state-publisher, ros-humble-ros2-controllers, ros-humble-ros2controlcli, ros-humble-ros2launch, ros-humble-rviz2, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-trajectory-msgs, ros-humble-twist-stamper, ros-humble-xacro
+Filename: ./ros-humble-mirte-base-control_0.2.2-174-g22e8fbc-2026.12.09.10.33_arm64.deb
+Size: 187686
+MD5sum: eac4e81134ee364714a7ccca9755187e
+SHA1: 926d3329344d10fa72e6247037f12a7dc27aa90e
+SHA256: ab8ad2afd93890f688c75d380f9694249192a5e436aedbb4faa24bfddda4a078
+SHA512: d12039a4a81850edc1a51cf9f0502e7e4b14ab1f06813514e9bb7d0d79ca27bb935da57f284d3cd6ef89379d4d26ec7d69840e94da21048c457a8ae37aa56356
+Description: ros2_control hardware interface and controller configuration for the MIRTE mobile bases (Pioneer: differential drive, Master: mecanum drive)
+
+Package: ros-humble-mirte-bringup
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.29
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 125
+Depends: ros-humble-image-common, ros-humble-image-transport-plugins, ros-humble-mirte-arm-control, ros-humble-mirte-base-control, ros-humble-mirte-master-description, ros-humble-mirte-msgs, ros-humble-mirte-telemetrix-cpp, ros-humble-mirte-teleop, ros-humble-rosbridge-server, ros-humble-topic-tools, ros-humble-usb-cam, ros-humble-web-video-server, ros-humble-xacro
+Filename: ./ros-humble-mirte-bringup_0.2.2-174-g22e8fbc-2026.12.09.10.29_arm64.deb
+Size: 18020
+MD5sum: 5f3b5d69634bfb6154fa7028fd5afdc9
+SHA1: c3df17f3e189545b6b1cd6f2a2a9fb1fa154d232
+SHA256: 70c767cbb9c0084a4f7629a6fd00dbee79a4eb4eb5cc976ee4d06263571300e4
+SHA512: 1c329f6afaf3ebeae9b70473da172cc89046ed850cc54303569f02edb75d3b529923bb156cd756e79d9d856bab10b23374daf74191790f5234b547aa091be4df
+Description: TODO: Package description
+
+Package: ros-humble-mirte-fastdds-discovery-setup
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.30
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 54
+Filename: ./ros-humble-mirte-fastdds-discovery-setup_0.2.2-174-g22e8fbc-2026.12.09.10.30_arm64.deb
+Size: 6960
+MD5sum: 57a7159ad117abe83808923e8a7147dc
+SHA1: 6f8c76b9a88dd1b3f9a321ba327bc269a17a8930
+SHA256: 1eb262883b589de9ffc1dc7207b5779b1fbce71cf90bd65e02ee63f41781fc4b
+SHA512: bb25ad7e420b71a45e17efe03d2e2883d04ff9b98e89c03aec6bb04133bb8e29abf8bb4a58a8ab9c015d92123349806664f43b672e040f732fd85f0b49a83c8b
+Description: The mirte_fastdds_discovery_setup package
+
+Package: ros-humble-mirte-master-description
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.30
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 26041
+Depends: ros-humble-joint-state-publisher, ros-humble-joint-state-publisher-gui, ros-humble-robot-state-publisher, ros-humble-rviz2, ros-humble-xacro
+Filename: ./ros-humble-mirte-master-description_0.2.2-174-g22e8fbc-2026.12.09.10.30_arm64.deb
+Size: 4256394
+MD5sum: 44c2938bea22798b794aa41d5d5980fa
+SHA1: 57f86cb86aee3528f44665f59e463f92ddf127b8
+SHA256: 2dd579cc83f12ed435765a99b6ce28aa58775b9f8a46b3520aa2d8325d10d863
+SHA512: e03f4ffd3b34abad71f2f89d05f28e569bde8e40705cebdb341d2bf6b3627a44a548ba671ebc9f08b2e7e8363f15d43fb8ed80e9746c8640ef72e043d6e058fe
+Description: MIRTE Master robot description (URDF and meshes), generated from the CAD model in mirte-master-frame
+
+Package: ros-humble-mirte-moveit-config
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.31
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 84
+Depends: ros-humble-controller-manager, ros-humble-joint-state-publisher, ros-humble-joint-state-publisher-gui, ros-humble-mirte-master-description, ros-humble-moveit-configs-utils, ros-humble-moveit-kinematics, ros-humble-moveit-planners, ros-humble-moveit-ros-move-group, ros-humble-moveit-ros-visualization, ros-humble-moveit-setup-assistant, ros-humble-moveit-simple-controller-manager, ros-humble-robot-state-publisher, ros-humble-rviz-common, ros-humble-rviz-default-plugins, ros-humble-rviz2, ros-humble-tf2-ros, ros-humble-xacro
+Filename: ./ros-humble-mirte-moveit-config_0.2.2-174-g22e8fbc-2026.12.09.10.31_arm64.deb
+Size: 10804
+MD5sum: fe2fc676a104d149ceef49a057c7bc8f
+SHA1: 74fe44f62db0010d4f0e6b32aca1ba484c71aeef
+SHA256: b4ca1bdaa2ef89b45940b5f2d04b5bf8893abb0d7e76ceb8cba912050565e753
+SHA512: 6347385cd3950e92941d4ac524cd177a035cc5eb04c6f42c4fcc6d7e7f33067cd63b31fb7a6851a0cf47e29be937c460dfdd6558f758517c1ef2f5c83f0c1ba5
+Homepage: http://moveit.ros.org/
+Description: An automatically generated package with all the configuration and launch files for using the mirte_master with the MoveIt Motion Planning Framework
+
+Package: ros-humble-mirte-msgs-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.31
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-mirte-msgs
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 5657
+Depends: ros-humble-mirte-msgs (= 0.2.2-174-g22e8fbc-2026.12.09.10.31)
+Filename: ./ros-humble-mirte-msgs-dbgsym_0.2.2-174-g22e8fbc-2026.12.09.10.31_arm64.ddeb
+Size: 3619762
+MD5sum: 175f3160d5eaa36e1ece15613425b739
+SHA1: b90d6864bf797bd8dbf03453022c49adcba5ea8d
+SHA256: e8226e9e735d10935add9aea529b6fbb9920b656e762e247374dafa0a67a532e
+SHA512: 32fea98e19a215ee453bd79ba3188e0123d7e8ba4f38bfa492e5699044e24acd4da70e2d3f15446536a17ff15e2d388f7e0cce09a7ec23d4e745d32519460a3a
+Description: debug symbols for ros-humble-mirte-msgs
+Build-Ids: 02e5acd89fe174d99f6a4165e0ef0e375d8fec2e 0326d9a6700887e4051e60a70bb1895ab92781f3 0f1f3f48fb1a58dfe4c7d685175395c87ab7a508 3afd8d12facf8803f86eb212672eeee15884ba71 532939534a8c0788632848bbf46cbddedf85ad8a 5a449c26914378ec1f1d1fb0cea686397fa26239 67a01cd249c747b74e834e2b28cebb7664b6224b 92d9a053c0e6a320c99899e348ea33e6d8d74c38 acd498783aa97c8e8a10b4d5e325663029cd5d78 b7f2cb31badb64d80e3db022e6520d94685da5d7 ca2eaeb2f1383fc2c18db9b3424e70749cbd33a2 f561e5edd7486947f387f05bf757f119c60ae2d7
+
+Package: ros-humble-mirte-msgs
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.31
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 9274
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 5.2), ros-humble-fastcdr, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs, ros-humble-std-msgs
+Filename: ./ros-humble-mirte-msgs_0.2.2-174-g22e8fbc-2026.12.09.10.31_arm64.deb
+Size: 458288
+MD5sum: 586dc7315cf0cb5b1394793cd1d31a0f
+SHA1: 326e6a70da6e4f1129c02f5641bdc4607d7063fc
+SHA256: 18577e61d11a97b314e24e774f80b8eb5cb80eb9bdcb98af88fcf34bf0633ebd
+SHA512: 728aae0711d9141e727a70c8f5c0136dfe3796b956a048a21b3adda8670b4854097aaa677171618ac7d27850e191ba319dc446aa4ec8fe33841c22efc57f8976
+Description: The mirte_msgs package
+
+Package: ros-humble-mirte-pioneer-description
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.34
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 15631
+Filename: ./ros-humble-mirte-pioneer-description_0.2.2-174-g22e8fbc-2026.12.09.10.34_arm64.deb
+Size: 2415180
+MD5sum: c4bf26f299f317167944ae75a64e7a18
+SHA1: 40d9273bdd29946b3b199ff7ca261b455ed48ba5
+SHA256: c3eb08fe3b8cb3e73e2374c0259d82e4036eab191efd10e22d11304676f1e90b
+SHA512: 96286f0dc137e7949ac03000951dc598e5a00cc99d844a8b957343cdf154733b0a9812a9f7755035b9c56791eb61f3ba15ef5756dbc554037bc5da71d8791074
+Description: TODO: Package description
+
+Package: ros-humble-mirte-telemetrix-cpp-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.35
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-mirte-telemetrix-cpp
+Maintainer: Arend-Jan van Hilten <tmxcpp@arend-jan.com>
+Installed-Size: 54945
+Depends: ros-humble-mirte-telemetrix-cpp (= 0.2.2-174-g22e8fbc-2026.12.09.10.35)
+Filename: ./ros-humble-mirte-telemetrix-cpp-dbgsym_0.2.2-174-g22e8fbc-2026.12.09.10.35_arm64.ddeb
+Size: 48959742
+MD5sum: 74488dc22e6a19a514bbff0ea3738c45
+SHA1: 879546d8a78da64d27d0b4c9b353287d401c5dfe
+SHA256: 6ff0b7cb1a475ba2e135b5ec8bc5d866f7a150f31faea9e93cc0b41141c7b025
+SHA512: 395ebb82b878c387b7eda31ca550ff5764fb45cef5e049cf278ad8f04f35e2bf9ed7365a63ace63ad2fb87e1cb06a8b763284920c615b0f3149a858174f4cf12
+Description: debug symbols for ros-humble-mirte-telemetrix-cpp
+Build-Ids: 1388dbc5d507bd147b5a366e7ef08a051add5e86 a5fe6cff5e73563aecb2238e3d5957f0d017c0a9 da759bab277f16ac34812b5bbc6d7fe5be969091
+
+Package: ros-humble-mirte-telemetrix-cpp
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.35
+Priority: optional
+Section: misc
+Maintainer: Arend-Jan van Hilten <tmxcpp@arend-jan.com>
+Installed-Size: 10054
+Depends: libc6 (>= 2.34), libfmt8 (>= 8.1.1+ds1), libgcc-s1 (>= 3.3.1), libgpiod2 (>= 1.1), libopencv-core4.5d (>= 4.5.4+dfsg), libopencv-imgcodecs4.5d (>= 4.5.4+dfsg), libopencv-stitching4.5d (>= 4.5.4+dfsg), libstdc++6 (>= 12), libboost-all-dev, libgpiod-dev, libopencv-dev, ros-humble-ament-index-cpp, ros-humble-backward-ros, ros-humble-color-util, ros-humble-cv-bridge, ros-humble-generate-parameter-library, ros-humble-launch, ros-humble-launch-ros, ros-humble-mirte-msgs, ros-humble-rclcpp, ros-humble-rcpputils, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-std-srvs
+Filename: ./ros-humble-mirte-telemetrix-cpp_0.2.2-174-g22e8fbc-2026.12.09.10.35_arm64.deb
+Size: 1307022
+MD5sum: 247d792b1a4f92c4e48008f41970e824
+SHA1: 1de1ee92484dbea3aad1f469a35bc26ddf4d7659
+SHA256: 1d9a8af4385c9cebdc9046082d54e269147bb115a1f805f9bdd7e766d1a05d6f
+SHA512: c6ac111fdd5a22f57de253f1c5f779b9a530143996cf59740d6c9addf951ec2c9aca4cdc915df33b58f2b191a3401f76fc01be41cf5cbe7183bdb113a3fc116e
+Description: Telemetrix cpp implementation
+
+Package: ros-humble-mirte-teleop
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.38
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 69
+Depends: ros-humble-diagnostic-updater, ros-humble-geometry-msgs, ros-humble-joy, ros-humble-joy-linux, ros-humble-rclpy, ros-humble-teleop-twist-joy, ros-humble-teleop-twist-keyboard
+Filename: ./ros-humble-mirte-teleop_0.2.2-174-g22e8fbc-2026.12.09.10.38_arm64.deb
+Size: 9450
+MD5sum: e8dbdd5a4044b1e340d992123faf4219
+SHA1: 230a7d95e152eef88a92f5c06108651ca48b1a1c
+SHA256: 29f816e55fe426c65b48cb48ec4bb6f1f9bff585bda9bfbbbf5f1ac916f9f3fa
+SHA512: ecc6abbed29fd590be24f7e68d63e578f5bb8f318b3b8a4785a5d8a9bb390cec10782eecc8ca91ec8ce4d0c8309974a472060acd98163ba2ef5334714094397a
+Description: The mirte_teleop package
+
+Package: ros-humble-mirte-test
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.38
+Priority: optional
+Section: misc
+Maintainer: Arend-Jan van Hilten <a.j.vanhilten@tudelft.nl>
+Installed-Size: 93
+Filename: ./ros-humble-mirte-test_0.2.2-174-g22e8fbc-2026.12.09.10.38_arm64.deb
+Size: 16748
+MD5sum: e6493e744fb838750eeb19d7ae9ff4f9
+SHA1: 42f75d88419b690f2fd89f67218d4a14e99e95d7
+SHA256: f3d1e2c4fd1bcb16649385728d05228c1c31259dd96dbb50c21e08014127a881
+SHA512: af5b2a7ac3aa7008f9d97aff10c748358eada80623adb464bc25d01db67d31abbafeea4f89583936141db58cf696d3d5d92c3c4e26555c9bcde3795a129eac9d
+Description: TODO: Package description
+
+Package: ros-humble-mirte-zenoh-setup
+Architecture: arm64
+Version: 0.2.2-174-g22e8fbc-2026.12.09.10.39
+Priority: optional
+Section: misc
+Maintainer: Martin Klomp <m.klomp@tudelft.nl>
+Installed-Size: 136
+Depends: ros-humble-rmw-zenoh-cpp
+Filename: ./ros-humble-mirte-zenoh-setup_0.2.2-174-g22e8fbc-2026.12.09.10.39_arm64.deb
+Size: 14554
+MD5sum: 452c92e009c454cb577de1105e9841da
+SHA1: 48e33e2b976892303906e533a98e15408499965b
+SHA256: 4a8881e44b58166e10e41cf283792e98dc848186796b8de582f2790b18358364
+SHA512: 02f41fe1dd49a3a84fe918c701bfc344ffb43f3752ab4cba6de6396f5aa7823b89dbd9fc8b0cacf757799f61f524b8a3f69d015662a9b42117b82c944bda39eb
+Description: The mirte_zenoh_setup package
+
+Package: ros-humble-orbbec-camera-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 1.5.22-2026.12.09.10.40
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-orbbec-camera
+Maintainer: Joe Dong <mocun@orbbec.com>
+Installed-Size: 27621
+Depends: ros-humble-orbbec-camera (= 1.5.22-2026.12.09.10.40)
+Filename: ./ros-humble-orbbec-camera-dbgsym_1.5.22-2026.12.09.10.40_arm64.ddeb
+Size: 23477554
+MD5sum: 4f6d6edfb95cb3304ae49e634a07ed10
+SHA1: d3dfe12a220f9b5b8e74404e86f77950f076e2df
+SHA256: 6e31533233a77288efdea07156c7af5962ae3b8077ab9dafab2920773632dd67
+SHA512: 6d0b661c433912a47092c621f08eabf2da6627c6fe2dbbec99312e056d3f8390676f9b86a662b012aa7593a80d2f5a058afe8ac380761bec3572584117451581
+Description: debug symbols for ros-humble-orbbec-camera
+Build-Ids: 08d3a315550b0da08ec0938ae318feabe85985f6 0b6bca0448d9eab707abe97b5c2b78e12b1986d8 2335894ef5e49e95e00b64e5f4b0451d440f9459 49f46f4de558021a25761d80110893b98242c450 9ca430387cb96171be8e985459178f898990c79a 9cc744f0c40c30ab8aa85268c32e2f66595464c4 ac5fe62778e46df1b08c04118e9372cff61eeb94 c61cb62e1c07a9594602e7581dc7881c8689c118 dda4201f01fc1e4e2fa03c4537fae4cdc7a57082
+
+Package: ros-humble-orbbec-camera-msgs-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 1.5.22-2026.12.09.10.39
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-orbbec-camera-msgs
+Maintainer: Joe Dong <mocun@orbbec.com>
+Installed-Size: 1823
+Depends: ros-humble-orbbec-camera-msgs (= 1.5.22-2026.12.09.10.39)
+Filename: ./ros-humble-orbbec-camera-msgs-dbgsym_1.5.22-2026.12.09.10.39_arm64.ddeb
+Size: 1209454
+MD5sum: cfce4e8b2f352e2324ab51d3ea5749a6
+SHA1: 95030ce57c89e6219b659b9ee4acec9896ac6062
+SHA256: 795ac70af9f8cbda1a89178c171121a7f4cb52ac6013c025d465083126548b1d
+SHA512: 2306c2611d0f6375c0b580886be7a1556a05cf645a279642b1244dc52d855a1301bafc70ed08705837982469dcf8e3639d7bdff0fec7a14541e39b25df25a3ac
+Description: debug symbols for ros-humble-orbbec-camera-msgs
+Build-Ids: 18734cf160d22ed8b761760233c6f2d37d3ee532 3e1683928a65f4e6d0f2357c3bfd2f6f80e7f0da 565a7f70113ea440b08507a92a59c598c682d035 680dc50a18eee91c421cf304bc9a1e903d12519f 6c5d05551d017855ef66df9d411ed4f0f3956ed3 8edcb941a144c4e8d40f0eb0dbfa74e6222cff21 97d7f4ea4e950c7a58f507857042b507b2cb3437 9d8c4a3ae29e81ebec9878283916f32c8c118f4e 9faa50539b6c33561cfe7f24c602e9d87d1984bd b3a9c112e659c1b101e39b308f9c77a6544e363d ee3bba6d00776591f2facdd167328c2af8dc3852 fbbc15c2f7b9763eaa08220ecdd4fef1b950ec1f
+
+Package: ros-humble-orbbec-camera-msgs
+Architecture: arm64
+Version: 1.5.22-2026.12.09.10.39
+Priority: optional
+Section: misc
+Maintainer: Joe Dong <mocun@orbbec.com>
+Installed-Size: 2748
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 5.2), ros-humble-fastcdr, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs
+Filename: ./ros-humble-orbbec-camera-msgs_1.5.22-2026.12.09.10.39_arm64.deb
+Size: 170508
+MD5sum: b4b529960dab9f15289cb4edbf0210e0
+SHA1: 0164aafab1e32f78fb2e0dcf445b77806111cd90
+SHA256: 3228a9563dc09ce4cd30d68112282aeec916b16db6f1dc66233d46be2ff78d27
+SHA512: 8e08330ddec7251317fdabd076f8e25b95804a57238ba0a2aa8444a606de9b9ba2e70065146dcf1e148e9d77a480bb34015c472e7e24d373612b22a3709d6476
+Description: A package containing orbbec camera messages definitions.
+
+Package: ros-humble-orbbec-camera
+Architecture: arm64
+Version: 1.5.22-2026.12.09.10.40
+Priority: optional
+Section: misc
+Maintainer: Joe Dong <mocun@orbbec.com>
+Installed-Size: 17775
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libegl1, libgcc-s1 (>= 4.5), libopencv-calib3d4.5d (>= 4.5.4+dfsg), libopencv-core4.5d (>= 4.5.4+dfsg), libopencv-imgcodecs4.5d (>= 4.5.4+dfsg), libopencv-imgproc4.5d (>= 4.5.4+dfsg), libopencv-stitching4.5d (>= 4.5.4+dfsg), libstdc++6 (>= 12), libdw-dev, libgflags-dev, libgl1-mesa-dev, libglu1-mesa-dev, libgoogle-glog-dev, nlohmann-json3-dev, ros-humble-ament-index-cpp, ros-humble-ament-lint-auto, ros-humble-ament-lint-common, ros-humble-backward-ros, ros-humble-builtin-interfaces, ros-humble-camera-info-manager, ros-humble-cv-bridge, ros-humble-diagnostic-msgs, ros-humble-diagnostic-updater, ros-humble-image-publisher, ros-humble-image-transport, ros-humble-orbbec-camera-msgs, ros-humble-rclcpp, ros-humble-rclcpp-components, ros-humble-sensor-msgs, ros-humble-statistics-msgs, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-tf2, ros-humble-tf2-eigen, ros-humble-tf2-msgs, ros-humble-tf2-ros, ros-humble-tf2-sensor-msgs
+Filename: ./ros-humble-orbbec-camera_1.5.22-2026.12.09.10.40_arm64.deb
+Size: 4494748
+MD5sum: 4e45dcec1b1c5650ad87e87997c370ca
+SHA1: 80f9923297bcf503b999c8daca6117bc9905a329
+SHA256: 84c1a90ede19e313bb678961416c1e188d03add73bef24beb6a7cffb1b5cf0af
+SHA512: 6330e692ba4a6e30823dfcaa001aab537b26254a144482f2a684920e4e2d16e1e8cba00778f03a1e65bccaf4dd250e801eb9a07bf9a26c758f2d7dbd67b54e8d
+Description: Orbbec Camera package
+
+Package: ros-humble-orbbec-description
+Architecture: arm64
+Version: 1.5.22-2026.12.09.10.42
+Priority: optional
+Section: misc
+Maintainer: toosimple <jian.dong@pobox.com>
+Installed-Size: 64045
+Filename: ./ros-humble-orbbec-description_1.5.22-2026.12.09.10.42_arm64.deb
+Size: 8952386
+MD5sum: b164a9a7c53111dbfea301f0a1de6d5f
+SHA1: 6bcda4eff148b1ca4845cdd82e0f70ee5bbd87fc
+SHA256: 870c089823f0098e5e98967523c36782d8266c446c22b5de7ab1fc2dda97dfdc
+SHA512: 64aacc66a8872404e98e0527bea9fd9ecc00ada724b0d0d86041a7a8e2785d1ed00efaf515ab4b5d4bee427bbc737603987da27161bf982e26335704f12a3aa6
+Description: TODO: Package description
+
+Package: ros-humble-teleop-twist-keyboard
+Architecture: arm64
+Version: 2-2026.12.09.10.43
+Priority: optional
+Section: misc
+Maintainer: Chris Lalancette <clalancette@openrobotics.org>
+Installed-Size: 46
+Depends: ros-humble-geometry-msgs, ros-humble-rclpy
+Filename: ./ros-humble-teleop-twist-keyboard_2-2026.12.09.10.43_arm64.deb
+Size: 9768
+MD5sum: 6803a732f54013957eff7cbc46532fc6
+SHA1: baf5e93faba69c4af40300045f29bd0ee8eb482c
+SHA256: 6f2d3623d4d165f6b8b7c9516046c53d2e70a23945ed3035ead571e3edbd075a
+SHA512: 1fbcba748c4c7573333df68242bd14d7d85999047f236e18129254fcb1e18764ab6238fd13eb8ec79daf3e2ee630534f201f119a984859869ceb7ffac31314ec
+Description: A robot-agnostic teleoperation node to convert keyboard commands to Twist messages.
+
+Package: ros-humble-usb-cam-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 2-2026.12.09.10.43
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-usb-cam
+Maintainer: Evan Flynn <evanflynn.msu@gmail.com>
+Installed-Size: 2668
+Depends: ros-humble-usb-cam (= 2-2026.12.09.10.43)
+Filename: ./ros-humble-usb-cam-dbgsym_2-2026.12.09.10.43_arm64.ddeb
+Size: 2386162
+MD5sum: 2740fd83878a39e1eaab97e0b28fa76f
+SHA1: 0776afad574c2ee6c761742aa0711c741dc2924b
+SHA256: 34482a8eb23a28e75710ce059d8cb89c8ee09f1c0b59dfd056da9c012e86fd85
+SHA512: 620f6dad467178e83d19c4ad22c2fe38c2608d75c2cbb89d77cb37b9c90a60be01f21949be38bb2923c57e48d062269ae57e2085fee9dbdfc7a95b2df85604b6
+Description: debug symbols for ros-humble-usb-cam
+Build-Ids: 34b62ac80a7cab168d139580c16520d07f3ed3f4 5287b40e4c36d6f5e78bb0a39b95c3bc8d24f5bc 85b96259ed484479b38592d2fa86dc9cec4ca546
+
+Package: ros-humble-usb-cam
+Architecture: arm64
+Version: 2-2026.12.09.10.43
+Priority: optional
+Section: misc
+Maintainer: Evan Flynn <evanflynn.msu@gmail.com>
+Installed-Size: 653
+Depends: libavcodec58 (>= 7:4.4), libavutil56 (>= 7:4.4), libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-core4.5d (>= 4.5.4+dfsg), libopencv-imgproc4.5d (>= 4.5.4+dfsg), libstdc++6 (>= 11), libswscale5 (>= 7:4.4), ffmpeg, libavcodec-dev, libavformat-dev, libavutil-dev, libswscale-dev, python3-pydantic, ros-humble-builtin-interfaces, ros-humble-camera-info-manager, ros-humble-cv-bridge, ros-humble-image-transport, ros-humble-image-transport-plugins, ros-humble-rclcpp, ros-humble-rclcpp-components, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-std-srvs, v4l-utils
+Filename: ./ros-humble-usb-cam_2-2026.12.09.10.43_arm64.deb
+Size: 163370
+MD5sum: e59ebe4152dd7ceeb55ba08e6508c7b8
+SHA1: 8a867944388f6ddba6473c2b4da52beffdb278cd
+SHA256: f5cbe55649befd56b27959134f0ba60f2f0ab5c39bad813192d48a7a1f9cdc90
+SHA512: 28d597f653fbb1c3977ffffa4a66c55a7c3ce13c75c0142bba7720c2c0effc6dc96d784fba7b58a5a8bf2c60f8541a5f103a1a8c6327a24aeb986bdc95a66585
+Homepage: http://wiki.ros.org/usb_cam
+Description: A ROS Driver for V4L USB Cameras
+
+Package: ros-humble-web-video-server-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 3.1.1-4-g5c60fad-2026.12.09.10.44
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-web-video-server
+Maintainer: Błażej Sowa <blazej@fictionlab.pl>
+Installed-Size: 8147
+Depends: ros-humble-web-video-server (= 3.1.1-4-g5c60fad-2026.12.09.10.44)
+Filename: ./ros-humble-web-video-server-dbgsym_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.ddeb
+Size: 7160296
+MD5sum: 672fd29432524e732ed1cd0dd5d504a6
+SHA1: 425913085f4831858350aac6f4f6236be081c9d5
+SHA256: fe13767037c45d16e97fa1048aa09e3465e91810b8971a9e2521c618d7ca084f
+SHA512: e95c432258e2343bf57bd013c5e0bceffd00fe66f70dac5f047a02e6f11713a347a3e76a89171ec99987e68e61351a9fc9876af8684f81b9270b6959cdeec36a
+Description: debug symbols for ros-humble-web-video-server
+Build-Ids: 769209fa71f9afb81dea34f6de63a5a2e44aee2f 9765a0219a2d180457f482c14de507b76e68f469 bce392a68c43caf05c0fbf8955760c7041c59162 fd2049e20b04cff5666424c2695e1d65ca3c47c7
+
+Package: ros-humble-web-video-server
+Architecture: arm64
+Version: 3.1.1-4-g5c60fad-2026.12.09.10.44
+Priority: optional
+Section: misc
+Maintainer: Błażej Sowa <blazej@fictionlab.pl>
+Installed-Size: 1277
+Depends: libavcodec58 (>= 7:4.4), libavformat58 (>= 7:4.4), libavutil56 (>= 7:4.4), libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-core4.5d (>= 4.5.4+dfsg), libopencv-imgcodecs4.5d (>= 4.5.4+dfsg), libopencv-imgproc4.5d (>= 4.5.4+dfsg), libstdc++6 (>= 11), libswscale5 (>= 7:4.4), libtinyxml2-9 (>= 8.0.0), ros-humble-async-web-server-cpp, ffmpeg, libavcodec-dev, libavformat-dev, libavutil-dev, libboost-all-dev, libopencv-dev, libswscale-dev, ros-humble-cv-bridge, ros-humble-image-transport, ros-humble-pluginlib, ros-humble-rclcpp, ros-humble-rclcpp-components, ros-humble-rmw, ros-humble-sensor-msgs
+Filename: ./ros-humble-web-video-server_3.1.1-4-g5c60fad-2026.12.09.10.44_arm64.deb
+Size: 296432
+MD5sum: 3858505e7998b2a78242b3177c07e7a2
+SHA1: 7fca1032745bd234de6c4d05f0120c35bdd58d3c
+SHA256: b15a28265358092b94287ffe841fe62da24199eb97a2c8de8c65e46f09fcd298
+SHA512: db8f6880628941dff254a3f6328909b154223bf233ebde2a1dd243098a82e957da591c0595f54f17de7bac52dc66dc76fd9d2a4f1320f71a19121e06a59cdf41
+Homepage: http://ros.org/wiki/web_video_server
+Description: HTTP Streaming of ROS Image Topics in Multiple Formats
+
